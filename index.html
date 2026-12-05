@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Ailyy 💗</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Trebuchet MS", sans-serif;
+  background: linear-gradient(
+    180deg,
+    #ffdce8 0%,
+    #f8d9f6 48%,
+    #ffb8c9 100%
+  );
+  color: #754052;
+  overflow-x: hidden;
+}
+
+/* Bunga dan hati dekorasi */
+.decor {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+  animation: sway 4s ease-in-out infinite alternate;
+}
+
+.flower {
+  top: 12px;
+  left: 8px;
+  font-size: 90px;
+  opacity: .65;
+}
+
+.heart {
+  top: 18%;
+  right: 7%;
+  font-size: 55px;
+  color: #f276a5;
+}
+
+@keyframes sway {
+  from { transform: rotate(-7deg) translateY(0); }
+  to { transform: rotate(7deg) translateY(-10px); }
+}
+
+.scene {
+  min-height: 100vh;
+  padding: 24px 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  isolation: isolate;
+}
+
+.scene::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse at 15% 75%,
+      #ff9eaf88, transparent 35%),
+    radial-gradient(ellipse at 90% 30%,
+      #ffffff99, transparent 30%);
+}
+
+/* Panel surat */
+.letter {
+  width: 100%;
+  max-width: 650px;
+  padding: 32px 25px;
+  text-align: center;
+  background: rgba(255, 249, 250, .82);
+  border: 2px solid rgba(255,255,255,.9);
+  border-radius: 35px;
+  box-shadow: 0 20px 60px #c7689140;
+  position: relative;
+  animation: arrive 1s ease;
+  backdrop-filter: blur(8px);
+}
+
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.envelope {
+  font-size: 56px;
+  animation: float 2.5s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(-8px); }
+}
+
+h1 {
+  color: #e56894;
+  font-size: clamp(32px, 7vw, 48px);
+  margin: 12px 0;
+}
+
+.small-title {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #c47d99;
+}
+
+.intro {
+  font-size: 17px;
+  line-height: 1.9;
+  margin: 25px auto;
+  max-width: 490px;
+}
+
+.pink {
+  color: #e4568a;
+  font-weight: bold;
+}
+
+.divider {
+  color: #ee94b6;
+  letter-spacing: 8px;
+  margin: 25px 0;
+}
+
+.question {
+  font-size: clamp(23px, 5vw, 32px);
+  line-height: 1.55;
+  color: #bc547d;
+  font-weight: bold;
+  margin: 22px 0;
+}
+
+.underline {
+  text-decoration: underline;
+  text-decoration-color: #f49bb9;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+button {
+  font-family: inherit;
+  border: 0;
+  padding: 14px 20px;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: .25s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+}
+
+.yes {
+  color: white;
+  background: linear-gradient(135deg, #fa8db5, #ed659a);
+  box-shadow: 0 7px 18px #ee7ca655;
+}
+
+.later {
+  color: #b65c81;
+  background: #fff0f5;
+  border: 1px solid #f3b2ca;
+}
+
+#reply {
+  display: none;
+  background: #fff0f5;
+  border-radius: 20px;
+  padding: 20px;
+  margin-top: 22px;
+  line-height: 1.8;
+  animation: arrive .5s ease;
+}
+
+.signature {
+  margin-top: 30px;
+  font-size: 21px;
+  color: #dc6895;
+}
+
+.note {
+  font-size: 13px;
+  color: #b78b9c;
+  margin-top: 12px;
+}
+
+.bouquet {
+  font-size: 45px;
+  margin-top: 14px;
+}
+
+/* Hati terbang */
+.floating-heart {
+  position: fixed;
+  bottom: -40px;
+  z-index: -1;
+  pointer-events: none;
+  animation: rise linear forwards;
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-110vh) rotate(35deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .letter {
+    padding: 28px 18px;
+    border-radius: 26px;
+  }
+
+  .intro {
+    font-size: 15px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .flower {
+    font-size: 60px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="decor flower">🌸</div>
+<div class="decor heart">♡</div>
+
+<main class="scene">
+  <section class="letter">
+
+    <div class="envelope">💌</div>
+
+    <div class="small-title">
+      A LITTLE LETTER FROM MY HEART
+    </div>
+
+    <h1>Untuk Ailyy 💗</h1>
+
+    <p class="intro">
+      Hai, <span class="pink">Ailyy!</span> 🌷
+      <br><br>
+
+      Makasih yaa udah jadi temanku selama ini.
+      Setiap ngobrol sama kamu, hari-hariku
+      terasa lebih ceria. 🥹✨
+      <br><br>
+
+      Aku senang bisa kenal kamu dan punya
+      kesempatan buat berbagi cerita sama kamu.
+      Mungkin selama ini aku belum pernah
+      bilang secara langsung...
+      <br><br>
+
+      Tapi sebenarnya, aku punya perasaan
+      yang lebih dari sekadar teman.
+      <br><br>
+
+      <span class="pink">
+        Aku suka sama kamu, Ailyy. 💕
+      </span>
+    </p>
+
+    <div class="divider">♡ ── 🌷 ── ♡</div>
+
+    <div class="question">
+      Aku ingin hubungan kita
+      <br>
+      <span class="underline">lebih dari teman...</span>
+      <br><br>
+      Ailyy, apakah kamu mau? 🥺💗
+    </div>
+
+    <p class="intro">
+      Nggak perlu buru-buru menjawab, yaa.
+      Aku ingin kamu menjawab dengan jujur
+      sesuai perasaanmu sendiri. 🤍
+    </p>
+
+    <div class="buttons">
+      <button class="yes" onclick="showReply('yes')">
+        Iya, aku mau! 💖
+      </button>
+
+      <button class="later" onclick="showReply('later')">
+        Aku pikir-pikir dulu 🌷
+      </button>
+
+      <button class="later" onclick="showReply('no')">
+        Kita temenan aja 🤍
+      </button>
+    </div>
+
+    <div id="reply" aria-live="polite"></div>
+
+    <div class="signature">
+      — Rian 💗
+    </div>
+
+    <div class="bouquet">💐🌷💐</div>
+
+    <div class="note">
+      Dibuat dengan tulus, khusus untuk Ailyy ♡
+    </div>
+
+  </section>
+</main>
+
+<script>
+function showReply(choice) {
+  const reply = document.getElementById("reply");
+
+  const messages = {
+    yes: "Makasih udah jujur sama aku, Ailyy! 🥹💗 Aku senang banget. Semoga kita bisa saling mengenal lebih dekat dan menjalani semuanya dengan baik. 🌷✨",
+    later: "Nggak apa-apa, Ailyy. 💕 Kamu boleh memikirkannya dulu. Aku menghargai waktu dan perasaanmu. 🌸",
+    no: "Makasih udah jujur, Ailyy. 🤍 Aku menghargai jawabanmu dan tetap berharap kita bisa saling menghormati sebagai teman. 🌷"
+  };
+
+  reply.textContent = messages[choice];
+  reply.style.display = "block";
+  reply.scrollIntoView({
+    behavior: "smooth",
+    block: "nearest"
+  });
+}
+
+/* Membuat hati kecil muncul secara berkala */
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "floating-heart";
+  heart.textContent = ["💗", "💕", "🌸", "♡"][
+    Math.floor(Math.random() * 4)
+  ];
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (14 + Math.random() * 18) + "px";
+  heart.style.animationDuration = (7 + Math.random() * 5) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 13000);
+}
+
+setInterval(createHeart, 800);
+</script>
+
+</body>
+</html>
